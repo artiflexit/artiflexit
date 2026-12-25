@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, we're Artiflex IT 👋
 
-<!--
-**artiflexit/artiflexit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+We're an IT and cybersecurity team based in Dubai, working with businesses across the Middle East, including the UAE, Oman and Saudi Arabia. Most days we're helping companies keep their endpoints, email, mobiles and networks safe, and keeping their IT running quietly in the background.
 
-Here are some ideas to get you started:
+### What we work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Managed detection and response** with [Sophos MDR](https://artiflexit.com/cybersecurity/security-operations/mdr/sophos-mdr) (we're a Sophos Platinum partner)
+- **Mobile device management** with [Hexnode UEM](https://artiflexit.com/cybersecurity/mobile-security/hexnode) (we're a Hexnode Premium partner)
+- **Endpoint protection** with [Sophos Endpoint](https://artiflexit.com/cybersecurity/endpoint/sophos-endpoint)
+- **Firewalls** with [Sophos XGS](https://artiflexit.com/cybersecurity/firewalls/sophos-xgs)
+- **Day-to-day IT support** through our [managed IT services](https://artiflexit.com/managed-services)
+
+You can see everything we cover on our [cybersecurity page](https://artiflexit.com/cybersecurity).
+
+### Free resources
+
+- [Security checklists for small and mid-sized businesses](https://gitlab.com/artiflex-it-security/security-checklists) (GitLab)
+- [Our blog](https://artiflexit.com/blog), with plain-English guides on email security, ransomware and mobile security
+
+### Say hello
+
+🌐 [artiflexit.com](https://artiflexit.com/) · 💼 [LinkedIn](https://www.linkedin.com/company/artiflex-information-technology-llc/)
